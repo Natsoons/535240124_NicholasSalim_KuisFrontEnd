@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-center">
+    <div class="form-container">
+        <h1>Login</h1>
+        <form id="login-form">
+            <div id="message" class="message"></div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" name="email" placeholder="Masukkan email Anda" required>
+                <label for="password">Kata Sandi</label>
+                <input type="password" name="password" placeholder="Masukkan kata sandi" required minlength="8">
+            </div>
+            <button type="submit-login">Login</button>
+        </form>
+        <div class="links">
+            <p>Belum punya akun? <a href="signup.html">Daftar di sini</a></p>
+            <p><a href="home.html">Kembali ke Home</a></p>
+        </div>
+    </div>
+    </body>
+</html>

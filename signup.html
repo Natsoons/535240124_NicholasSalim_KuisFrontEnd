@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-center">
+    <div class="form-container">
+        <h1>Buat Akun Baru</h1>
+        <form id="signup-form">
+            <div id="message" class="message"></div>
+                <div class="input-group">
+                    <label for="fullname">Nama Lengkap</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Min 3, Max 32 karakter" required minlength="3" maxlength="32">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                    <label for="phone">Nomor Handphone</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Contoh: 081234567890" required minlength="10" maxlength="16" pattern="[0-9]+">
+                    <label for="password">Kata Sandi</label>
+                    <input type="password" id="password" name="password" placeholder="Minimal 8 karakter" required minlength="8">
+                    <label for="confirm-password">Konfirmasi Kata Sandi</label>
+                    <input type="password" id="confirm-password" name="confirm-password" placeholder="Ulangi kata sandi" required minlength="8">
+                </div>
+            <button type="submit">Daftar</button>
+        </form>
+        <div class="links">
+            <p>Sudah punya akun? <a href="535240124_NicholasSalim_Kuis.html">Login di sini</a></p>
+            <p><a href="home.html">Kembali ke Home</a></p>
+        </div>
+    </div>
+
+    <script src="password.js"></script>
+
+    </body>
+</html>

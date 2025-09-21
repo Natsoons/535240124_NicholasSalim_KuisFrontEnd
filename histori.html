@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histori Pembelian</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" style="padding-top: 40px;">
+        <h1>Histori Pembelian Anda</h1>
+        
+        <table class="history-table">
+            <thead>
+                <tr>
+                    <th>Nama Produk</th>
+                    <th>Jenis</th>
+                    <th>Tanggal Pembelian</th>
+                    <th>Harga Dibayar</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="histori-body">
+                </tbody>
+        </table>
+        
+        <p id="pesan-kosong" style="text-align: center; display: none;">Belum ada riwayat pembelian.</p>
+        <div>
+            <a href="home.html" class="button">Kembali ke Home</a>
+        </div>
+    </div>
+    <script src="histori.js"></script>
+</body>
+</html>

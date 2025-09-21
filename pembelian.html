@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pembelian Asuransi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-center">
+    <div class="form-container purchase-container">
+        <h1 id="page-title">Memuat Formulir...</h1>
+        <div id="form-asuransi-mobil" class="purchase-form">
+            <form id="purchase-form-mobil">
+                <div class="input-grid">
+                    <div class="input-column">
+                        <div class="input-group">
+                            <label for="merk-mobil">Merk Mobil</label><input type="text" id="merk-mobil">
+                            <label for="jenis-mobil">Jenis Mobil</label><input type="text" id="jenis-mobil">
+                            <label for="tahun-pembuatan">Tahun Pembuatan</label><input type="number" id="tahun-pembuatan">
+                            <label for="harga-mobil">Harga Mobil (Rp)</label><input type="number" id="harga-mobil">
+                            <label for="nomor-plat">Nomor Plat Mobil</label><input type="text" id="nomor-plat">
+                            <label for="nomor-mesin">Nomor Mesin</label><input type="text" id="nomor-mesin">
+                            <label for="nomor-rangka">Nomor Rangka</label><input type="text" id="nomor-rangka">
+                            <label for="nama-pemilik-mobil">Nama Pemilik</label><input type="text" id="nama-pemilik-mobil">
+                        </div>
+                    </div>
+                </div>
+                <div class="premium-display">
+                    <h3>Estimasi Premi Tahunan Anda:</h3>
+                    <p id="harga-premi-mobil">Rp 0</p>
+                </div>
+                <a href="checkout.html" class="button">Checkout</a>
+            </form>
+        </div>
+
+        <div id="form-asuransi-kesehatan" class="purchase-form">
+            <form id="purchase-form-kesehatan">
+                <div class="input-group">
+                    <label for="nama-kesehatan">Nama Lengkap (sesuai KTP)</label><input type="text" id="nama-kesehatan">
+                    <label for="tanggal-lahir-kesehatan">Tanggal Lahir</label><input type="date" id="tanggal-lahir-kesehatan">
+                    <label for="pekerjaan">Pekerjaan</label><input type="text" id="pekerjaan" >
+                </div>
+                <div class="input-group">
+                    <label for="merokok-input">Merokok? (Jawab ya/tidak)</label>
+                    <input type="text" id="merokok-input">
+                    <label for="hipertensi-input">Punya Riwayat Hipertensi? (Jawab ya/tidak)</label>
+                    <input type="text" id="hipertensi-input">
+                    <label for="diabetes-input">Diabetes? (Jawab ya/tidak)</label>
+                    <input type="text" id="diabetes-input">
+                </div>
+                <div class="premium-display">
+                    <h3>Estimasi Premi Tahunan Anda:</h3>
+                    <p id="harga-premi-kesehatan">Rp 0</p>
+                </div>
+                <a href="checkout.html" class="button">Checkout</a>
+            </form>
+        </div>
+
+        <div id="form-asuransi-jiwa" class="purchase-form">
+            <form id="purchase-form-jiwa">
+                <div class="input-group"><label for="nama-jiwa">Nama Lengkap (sesuai KTP)</label><input type="text" id="nama-jiwa"></div>
+                <div class="input-group"><label for="tanggal-lahir-jiwa">Tanggal Lahir</label><input type="date" id="tanggal-lahir-jiwa"></div>
+                <div class="input-group">
+                    <label for="besaran-pertanggungan">Besaran Pertanggungan</label>
+                    <select id="besaran-pertanggungan" >
+                        <option value="">-- Pilih Jumlah --</option>
+                        <option value="1000000000">Rp 1.000.000.000</option>
+                        <option value="2000000000">Rp 2.000.000.000</option>
+                        <option value="3500000000">Rp 3.500.000.000</option>
+                        <option value="5000000000">Rp 5.000.000.000</option>
+                        <option value="10000000000">Rp 10.000.000.000</option>
+                    </select>
+                </div>
+                    <h3>Estimasi Premi Bulanan Anda:</h3>
+                    <p id="harga-premi-jiwa">Rp 0</p>
+                <a href="checkout.html" class="button">Checkout</a>
+            </form>
+        </div>
+    </div>
+    <script src="pembelian.js"></script>
+</body>
+</html>
